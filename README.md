@@ -1,5 +1,4 @@
-# Angry Birds - OpenGL/GLUT Physics Game
-
+# Angry Birds - OpenGL/GLUT
 A classic Angry Birds clone built from scratch using C++ and OpenGL/GLUT. This project avoids modern engine abstractions to demonstrate fundamental computer graphics algorithms and physics simulations.
 
 ## 🚀 Features
